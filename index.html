@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTHA VR অ্যানাটমি · ইনস্টল ও আপডেট</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="ASTHA VR অ্যানাটমি: Meta Quest-এ ইনস্টল আর আপডেটের একমাত্র জায়গা। PretendMind-এর তৈরি।">
+<link rel="icon" href="assets/icon-192.png">
+<style>
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-bengali-400.woff2) format('woff2');font-weight:400;unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-bengali-600.woff2) format('woff2');font-weight:600;unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-bengali-700.woff2) format('woff2');font-weight:700;unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-latin-400.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-latin-600.woff2) format('woff2');font-weight:600}
+@font-face{font-family:Hind;src:url(assets/fonts/hind-siliguri-latin-700.woff2) format('woff2');font-weight:700}
+:root{--ink:#081a2c;--navy:#00477a;--or:#ee7300;--mist:#cdd3d7;--txt:#e8eef3;--sub:#9fb3c4;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;font-family:Hind,system-ui,sans-serif;color:var(--txt);line-height:1.65;font-size:17px;
+ background:radial-gradient(1200px 600px at 80% -10%,rgba(0,71,122,.55),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(238,115,0,.10),transparent 60%),var(--ink);min-height:100vh}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+header img.pm{height:26px;opacity:.95}
+.lang{font-size:14px;color:var(--sub);text-decoration:none;border:1px solid var(--line);padding:6px 14px;border-radius:999px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:40px 0 56px}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--or);font-weight:600}
+.kicker i{width:28px;height:2px;background:var(--or);display:inline-block}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:14px 0 16px;font-weight:700;letter-spacing:-.01em}
+h1 b{color:var(--or);font-weight:700}
+.lead{color:var(--sub);font-size:19px;max-width:560px;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:600;text-decoration:none;font-size:17px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:var(--or);color:#fff;box-shadow:0 10px 30px rgba(238,115,0,.28)}
+.btn.s{border:1px solid var(--line);background:var(--card)}
+.btn svg{width:20px;height:20px}
+.ver{font-size:14px;color:var(--sub);margin-top:14px}
+.ver b{color:var(--txt)}
+.appcard{position:relative;border-radius:28px;padding:34px;background:linear-gradient(160deg,rgba(0,71,122,.55),rgba(8,26,44,.9));border:1px solid var(--line);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.appcard img{width:132px;height:132px;border-radius:30px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.appcard h3{margin:18px 0 4px;font-size:22px}
+.appcard p{margin:0;color:var(--sub);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+.stats b{display:block;font-size:22px;color:var(--or)}
+.stats span{font-size:13px;color:var(--sub)}
+h2{font-size:30px;margin:0 0 8px}
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sec>p.sub{color:var(--sub);margin:0 0 28px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.way.rec{border-color:rgba(238,115,0,.55);background:linear-gradient(180deg,rgba(238,115,0,.09),var(--card))}
+.tag{align-self:flex-start;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--sub);margin-bottom:14px}
+.way.rec .tag{background:var(--or);color:#fff}
+.way .ic{width:46px;height:46px;border-radius:13px;background:rgba(0,71,122,.6);display:grid;place-items:center;margin-bottom:14px}
+.way .ic svg{width:24px;height:24px;stroke:#fff}
+.way h3{margin:0 0 6px;font-size:21px}
+.way p{margin:0 0 14px;color:var(--sub);font-size:15.5px}
+ol{margin:0;padding-left:20px}
+ol li{margin:6px 0;font-size:15.5px}
+code{font-family:ui-monospace,Menlo,monospace;background:rgba(255,255,255,.08);padding:2px 7px;border-radius:7px;font-size:.92em;color:#fff}
+.way .btn{margin-top:auto;justify-content:center}
+.upd{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.upd div{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.upd h4{margin:0 0 6px;font-size:18px}
+.upd p{margin:0;color:var(--sub);font-size:15.5px}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px}
+.tips div{display:flex;gap:12px}
+.tips svg{flex:none;width:22px;height:22px;stroke:var(--or);margin-top:3px}
+.tips p{margin:0;font-size:15.5px;color:var(--sub)}
+.tips p b{color:var(--txt)}
+#log{display:grid;gap:12px}
+#log article{padding:18px 22px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+#log h4{margin:0;font-size:17px}
+#log time{font-size:13px;color:var(--sub)}
+#log p{margin:6px 0 0;color:var(--sub);font-size:15px}
+footer{padding:46px 0 60px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:30px}
+footer .site{font-size:22px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+footer .site span{color:var(--or)}
+footer small{display:block;color:var(--sub);font-size:13.5px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.ways,.upd{grid-template-columns:1fr}.tips{grid-template-columns:1fr}}
+[data-en]{display:none}
+body.en [data-bn]{display:none}
+body.en [data-en]{display:revert}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://www.pretendmind.com" aria-label="PretendMind"><img class="pm" src="assets/pretendmind-logo-white.png" alt="PretendMind"></a>
+  <a class="lang" href="#" id="lg"><span data-bn>English</span><span data-en>বাংলা</span></a>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="kicker"><i></i><span data-bn>ইনস্টল ও আপডেট</span><span data-en>Install &amp; updates</span></div>
+    <h1 data-bn>ASTHA VR <b>অ্যানাটমি</b></h1>
+    <h1 data-en>ASTHA VR <b>Anatomy</b></h1>
+    <p class="lead" data-bn>কমিউনিটি প্যারামেডিক প্রশিক্ষণের জন্য ভার্চুয়াল রিয়েলিটি। Meta Quest 3 আর 3S-এ চলে, ইন্টারনেট ছাড়াও। সর্বশেষ ভার্সন সবসময় এই পাতায়।</p>
+    <p class="lead" data-en>Virtual-reality anatomy for community paramedic training. Runs on Meta Quest 3 and 3S, also without internet. The newest version is always on this page.</p>
+    <div class="cta">
+      <a class="btn p" href="https://astha.pretendmind.com/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-4l-2-3h-2l-2 3H5a2 2 0 0 1-2-2z"/><circle cx="8" cy="11" r="1.5"/><circle cx="16" cy="11" r="1.5"/></svg><span data-bn>এখনই খুলুন</span><span data-en>Open now</span></a>
+      <a class="btn s" id="apk" href="https://github.com/learningbangladesh/astha-vr/releases/latest/download/astha-vr.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span data-bn>অফলাইন APK নামান</span><span data-en>Download offline APK</span></a>
+    </div>
+    <div class="ver"><span data-bn>সর্বশেষ:</span><span data-en>Latest:</span> <b id="v">v1.8.3</b> <span id="vd"></span> · <span data-bn>প্রায় ১৪৭ MB</span><span data-en>about 147 MB</span></div>
+  </div>
+  <div class="appcard">
+    <img src="assets/icon-512.png" alt="ASTHA VR">
+    <h3>ASTHA VR</h3>
+    <p data-bn>Meta Quest 3 · 3S</p><p data-en>Meta Quest 3 · 3S</p>
+    <div class="stats">
+      <div><b data-bn>৫</b><b data-en>5</b><span data-bn>মডিউল</span><span data-en>modules</span></div>
+      <div><b data-bn>৪২</b><b data-en>42</b><span data-bn>পাঠ</span><span data-en>lessons</span></div>
+      <div><b data-bn>৩২০</b><b data-en>320</b><span data-bn>কুইজ প্রশ্ন</span><span data-en>quiz questions</span></div>
+      <div><b data-bn>৫</b><b data-en>5</b><span data-bn>রোগীর কেস</span><span data-en>patient cases</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 data-bn>তিনভাবে চালানো যায়</h2><h2 data-en>Three ways to run it</h2>
+  <p class="sub" data-bn>বেশিরভাগ হেডসেটের জন্য প্রথমটাই যথেষ্ট। ক্লাসের হেডসেট পুরো অফলাইনে রাখতে চাইলে দ্বিতীয়টা।</p>
+  <p class="sub" data-en>The first way is enough for most headsets. Use the second to keep class headsets fully offline.</p>
+  <div class="ways">
+    <div class="way rec">
+      <span class="tag" data-bn>সবচেয়ে সহজ · সুপারিশ</span><span class="tag" data-en>Easiest · recommended</span>
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <h3 data-bn>হেডসেটের ব্রাউজারে</h3><h3 data-en>In the headset browser</h3>
+      <p data-bn>কিছু ইনস্টল করতে হয় না। আপডেট নিজে থেকেই আসে।</p><p data-en>Nothing to install. Updates arrive by themselves.</p>
+      <ol data-bn><li>হেডসেট পরে <b>Browser</b> অ্যাপ খুলুন।</li><li>ঠিকানায় লিখুন <code>astha.pretendmind.com</code></li><li>কমলা <b>VR</b> বাটন চাপুন।</li><li>"অফলাইন রেডি" দেখালে পরের বার Wi-Fi ছাড়াও চলবে।</li></ol>
+      <ol data-en><li>Put on the headset and open the <b>Browser</b> app.</li><li>Type <code>astha.pretendmind.com</code></li><li>Press the orange <b>VR</b> button.</li><li>Once it shows "offline ready", it also works without Wi-Fi.</li></ol>
+    </div>
+    <div class="way">
+      <span class="tag" data-bn>পুরো অফলাইন</span><span class="tag" data-en>Fully offline</span>
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7v7m0 0-3-3m3 3 3-3M9 18h6"/></svg></div>
+      <h3 data-bn>APK ইনস্টল</h3><h3 data-en>Install the APK</h3>
+      <p data-bn>একবার কম্পিউটার লাগে। হেডসেটের লাইব্রেরিতে অ্যাপ হিসেবে থাকে।</p><p data-en>Needs a computer once. Lives in the headset library as an app.</p>
+      <ol data-bn><li>Meta Horizon ফোন অ্যাপে হেডসেটের <b>Developer mode</b> চালু করুন।</li><li>USB-C দিয়ে কম্পিউটারে লাগান, হেডসেটে USB debugging <b>Allow</b> করুন।</li><li><b>Meta Quest Developer Hub</b> বা <b>SideQuest</b>-এ APK টেনে ছাড়ুন।</li><li>হেডসেটে Library → <b>Unknown Sources</b> → ASTHA VR।</li></ol>
+      <ol data-en><li>Turn on <b>Developer mode</b> for the headset in the Meta Horizon phone app.</li><li>Connect it to a computer with USB-C and <b>Allow</b> USB debugging in the headset.</li><li>Drag the APK into <b>Meta Quest Developer Hub</b> or <b>SideQuest</b>.</li><li>In the headset: Library → <b>Unknown Sources</b> → ASTHA VR.</li></ol>
+      <a class="btn s" style="margin-top:18px" href="https://github.com/learningbangladesh/astha-vr/releases/latest/download/astha-vr.apk"><span data-bn>সর্বশেষ APK</span><span data-en>Latest APK</span></a>
+    </div>
+    <div class="way">
+      <span class="tag" data-bn>আসছে</span><span class="tag" data-en>Coming</span>
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 12a2 2 0 0 1-2 1.8h-9a2 2 0 0 1-2-1.8z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
+      <h3 data-bn>Meta Store থেকে</h3><h3 data-en>From the Meta Store</h3>
+      <p data-bn>আমন্ত্রণ লিংক দিয়ে Store থেকে ইনস্টল, আপডেট নিজে নিজে। Developer mode লাগবে না।</p><p data-en>Install from the Store with an invite link; updates are automatic. No developer mode needed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 data-bn>আপডেট কীভাবে পাবেন</h2><h2 data-en>How updates reach you</h2>
+  <p class="sub" data-bn>নতুন ভার্সন এলে এই পাতাতেই থাকবে। লিংক কখনো বদলাবে না।</p><p class="sub" data-en>New versions always appear on this page. The links never change.</p>
+  <div class="upd">
+    <div><h4 data-bn>ব্রাউজারে চালালে</h4><h4 data-en>Browser</h4><p data-bn>কিছু করতে হয় না। Wi-Fi-তে খুললেই নতুনটা নামে, তারপর আবার অফলাইনে চলে।</p><p data-en>Nothing to do. Open it once on Wi-Fi and the new version downloads, then it runs offline again.</p></div>
+    <div><h4 data-bn>APK চালালে</h4><h4 data-en>APK</h4><p data-bn>"সর্বশেষ APK" আবার নামিয়ে একইভাবে ইনস্টল করুন। আগের অগ্রগতি থেকে যায়।</p><p data-en>Download "Latest APK" again and install it the same way. Progress is kept.</p></div>
+    <div><h4 data-bn>কোন ভার্সন চলছে</h4><h4 data-en>Which version</h4><p data-bn>অ্যাপের হোম পাতার নিচে ভার্সন লেখা থাকে। নিচের তালিকার সাথে মিলিয়ে নিন।</p><p data-en>The version is shown at the bottom of the app home page. Compare it with the list below.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 data-bn>ক্লাসে ব্যবহারের আগে</h2><h2 data-en>Before a class</h2>
+  <p class="sub" data-bn>ভালো অভিজ্ঞতা আর মাথা না ঘোরানোর জন্য।</p><p class="sub" data-en>For a good, comfortable session.</p>
+  <div class="tips">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p data-bn><b>বসে ব্যবহার করুন।</b> Guardian = Stationary। হাঁটতে হয় না।</p><p data-en><b>Stay seated.</b> Guardian = Stationary. No walking needed.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p data-bn><b>প্রতি জনে ১০-১৫ মিনিট</b>, তারপর বিরতি।</p><p data-en><b>10–15 minutes each</b>, then a break.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p data-bn><b>হেডসেট চার্জ</b> ৮০%-এর বেশি রাখুন, অ্যাপ আগে একবার খুলে রাখুন।</p><p data-en><b>Charge headsets</b> above 80% and open the app once beforehand.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><p data-bn><b>মডেল দূরে গেলে</b> মুঠি ১.৫ সেকেন্ড ধরে রাখুন বা Meta বাটন লম্বা চাপুন।</p><p data-en><b>Model drifted away?</b> Hold a fist for 1.5 s or long-press the Meta button.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 data-bn>ভার্সনের ইতিহাস</h2><h2 data-en>Version history</h2>
+  <p class="sub"><a href="https://github.com/learningbangladesh/astha-vr/releases" data-bn>সব ভার্সন ও APK →</a><a href="https://github.com/learningbangladesh/astha-vr/releases" data-en>All versions and APKs →</a></p>
+  <div id="log"></div>
+</section>
+
+<footer>
+  <div>
+    <img src="assets/pretendmind-logo-white.png" alt="PretendMind">
+    <small data-bn>ডিজাইন ও ডেভেলপমেন্ট: PretendMind</small><small data-en>Designed and developed by PretendMind</small>
+  </div>
+  <a class="site" href="https://www.pretendmind.com">www.<span>pretendmind</span>.com</a>
+</footer>
+</div>
+<script>
+const b=document.body,lg=document.getElementById('lg');
+if((navigator.language||'').slice(0,2)!=='bn'&&location.hash!=='#bn'&&localStorage.lang!=='bn'){if(localStorage.lang==='en'||location.hash==='#en')b.classList.add('en')}
+lg.onclick=e=>{e.preventDefault();b.classList.toggle('en');localStorage.lang=b.classList.contains('en')?'en':'bn'};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('https://api.github.com/repos/learningbangladesh/astha-vr/releases?per_page=20').then(r=>r.json()).then(list=>{
+  if(!Array.isArray(list))return;
+  const rel=list.filter(r=>!r.draft);const latest=rel.find(r=>!r.prerelease);
+  if(latest){document.getElementById('v').textContent=latest.tag_name;document.getElementById('vd').textContent='('+new Date(latest.published_at).toLocaleDateString('en-GB')+')'}
+  document.getElementById('log').innerHTML=rel.map(r=>`<article><h4>${esc(r.name||r.tag_name)}${r.prerelease?' · <span style="color:#ee7300">pre-release</span>':''}</h4><time>${new Date(r.published_at).toLocaleDateString('en-GB')}</time><p>${esc(r.body||'')}</p></article>`).join('');
+}).catch(()=>{});
+</script>
+</body>
+</html>
